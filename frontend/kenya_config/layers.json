@@ -38,6 +38,8 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-ndvi/{YYYY_MM_DD}/250m_16_days_NDVI.tif&rescale=-2000,10000&colormap_name=ylgn",
     "dates": [
+      "2026-02-26",
+      "2026-03-22",
       "2026-03-30",
       "2026-04-07",
       "2026-04-15"
@@ -120,6 +122,8 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-lst-day/{YYYY_MM_DD}/LST_Day_1km.tif&rescale=13000,16000&colormap_name=ylorrd",
     "dates": [
+      "2026-03-06",
+      "2026-03-30",
       "2026-04-07",
       "2026-04-15",
       "2026-04-23"
@@ -270,6 +274,8 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-sr/{YYYY_MM_DD}/sur_refl_b01.tif&rescale=0,5000&colormap_name=greys",
     "dates": [
+      "2026-03-06",
+      "2026-03-30",
       "2026-04-07",
       "2026-04-15",
       "2026-04-23"
@@ -298,6 +304,8 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-sr/{YYYY_MM_DD}/sur_refl_b02.tif&rescale=0,7000&colormap_name=greys",
     "dates": [
+      "2026-03-06",
+      "2026-03-30",
       "2026-04-07",
       "2026-04-15",
       "2026-04-23"
@@ -357,31 +365,7 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-monthly/{YYYY_MM_DD}",
     "dates": [
-      "2024-04-01",
-      "2024-05-01",
-      "2024-06-01",
-      "2024-07-01",
-      "2024-08-01",
-      "2024-09-01",
-      "2024-10-01",
-      "2024-11-01",
-      "2024-12-01",
-      "2025-01-01",
-      "2025-02-01",
-      "2025-03-01",
-      "2025-04-01",
-      "2025-05-01",
-      "2025-06-01",
-      "2025-07-01",
-      "2025-08-01",
-      "2025-09-01",
-      "2025-10-01",
-      "2025-11-01",
-      "2025-12-01",
-      "2026-01-01",
-      "2026-02-01",
-      "2026-03-01",
-      "2026-04-01"
+      "2026-03-01"
     ],
     "admin_code": "pcode",
     "admin_level": 3,
@@ -453,10 +437,6 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-biannual/{YYYY_MM_DD}",
     "dates": [
-      "2024-02-28",
-      "2024-09-30",
-      "2025-02-28",
-      "2025-09-30",
       "2026-09-30"
     ],
     "admin_code": "pcode",
@@ -529,14 +509,6 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-quadseasonal/{YYYY_MM_DD}",
     "dates": [
-      "2024-02-28",
-      "2024-04-30",
-      "2024-09-30",
-      "2024-11-30",
-      "2025-02-28",
-      "2025-04-30",
-      "2025-09-30",
-      "2025-11-30",
       "2026-09-30"
     ],
     "admin_code": "pcode",
