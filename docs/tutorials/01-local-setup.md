@@ -44,7 +44,7 @@ Place the whole bundle folder at `~/lmr-bundle/` on your machine.
 ## Step 1: Get the repository
 
 ```bash
-git clone -b abhas-local-testing https://github.com/ConorHuh/wfp-lmr-capstone.git
+git clone -b abhas-local-testing https://github.com/B3ND3R/wfp-lmr-capstone.git
 cd wfp-lmr-capstone
 ```
 

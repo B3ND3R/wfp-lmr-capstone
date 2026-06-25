@@ -207,12 +207,18 @@ After running the pipeline, you can inspect the intermediate files:
 open http://localhost:9001
 
 # Or use the Python parquet reader:
-docker compose -f docker-compose.local.yml --profile cli run --rm lmr-cli python3 -c "
+# Note: --entrypoint uv is required because the image ENTRYPOINT is "uv run --no-sync lmr"
+docker compose -f docker-compose.local.yml --profile cli run --rm --entrypoint uv lmr-cli \
+  run --no-sync python3 -c "
 import boto3, pandas as pd, io
 s3 = boto3.client('s3', endpoint_url='http://minio:9000',
     aws_access_key_id='minioadmin', aws_secret_access_key='minioadmin')
-obj = s3.get_object(Bucket='lmr-data-cogs-local', 
-    Key='inference/ward_features_.../ward_features_biannual.parquet')
+# Find the most recent ward_features directory
+resp = s3.list_objects_v2(Bucket='lmr-data-cogs-local', Prefix='inference/ward_features_')
+dirs = sorted({k['Key'].split('/')[1] for k in resp.get('Contents', [])})
+key = f'inference/{dirs[-1]}/ward_features_biannual.parquet'
+print('Reading:', key)
+obj = s3.get_object(Bucket='lmr-data-cogs-local', Key=key)
 df = pd.read_parquet(io.BytesIO(obj['Body'].read()))
 print(df.head())
 print(df.columns.tolist())

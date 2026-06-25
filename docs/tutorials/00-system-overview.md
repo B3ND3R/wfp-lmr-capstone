@@ -13,7 +13,7 @@ Every 10 days, the platform:
 3. **Runs ensemble ML models** to predict livestock mortality risk for each ward
 4. **Displays the predictions** on an interactive web map that WFP field teams can use
 
-The goal is to give WFP early warning of livestock loss before the next survey cycle — so aid can be pre-positioned rather than reactive.
+This tool provides early warning for livestock mortality in Kenya, allowing WFP field teams to take action before crises occur.
 
 ---
 

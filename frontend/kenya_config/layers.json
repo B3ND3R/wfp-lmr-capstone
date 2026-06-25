@@ -42,7 +42,9 @@
       "2026-03-22",
       "2026-03-30",
       "2026-04-07",
-      "2026-04-15"
+      "2026-04-15",
+      "2026-05-09",
+      "2026-05-25"
     ],
     "legend_text": "Normalized Difference Vegetation Index - vegetation health indicator (scale /10000)",
     "legend": [
@@ -126,7 +128,10 @@
       "2026-03-30",
       "2026-04-07",
       "2026-04-15",
-      "2026-04-23"
+      "2026-04-23",
+      "2026-05-17",
+      "2026-06-02",
+      "2026-06-10"
     ],
     "legend_text": "Daytime Land Surface Temperature (Kelvin x 50, e.g. 14500 = 290K = 17C)",
     "legend": [
@@ -278,7 +283,10 @@
       "2026-03-30",
       "2026-04-07",
       "2026-04-15",
-      "2026-04-23"
+      "2026-04-23",
+      "2026-05-17",
+      "2026-06-02",
+      "2026-06-10"
     ],
     "legend_text": "MODIS Band 1 (Red) surface reflectance",
     "legend": [
@@ -308,7 +316,10 @@
       "2026-03-30",
       "2026-04-07",
       "2026-04-15",
-      "2026-04-23"
+      "2026-04-23",
+      "2026-05-17",
+      "2026-06-02",
+      "2026-06-10"
     ],
     "legend_text": "MODIS Band 2 (NIR) surface reflectance",
     "legend": [
@@ -365,7 +376,9 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-monthly/{YYYY_MM_DD}",
     "dates": [
-      "2026-03-01"
+      "2026-03-01",
+      "2026-04-01",
+      "2026-05-01"
     ],
     "admin_code": "pcode",
     "admin_level": 3,

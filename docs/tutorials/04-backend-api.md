@@ -141,6 +141,9 @@ The most important endpoint for Prism's prediction layer. Returns ward-level pre
 #   livestock-mortality-quadseasonal
 #   livestock-mortality-monthly
 #   livestock-mortality (generic alias)
+#
+# Make sure to change the date in the URL to one you have predictions for.
+# You can look at localhost:9001 and navigate to predictions/livestock-mortality to see what dates are available.
 
 curl "http://localhost:8000/predictions/livestock-mortality-biannual/2025-09-30"
 ```
