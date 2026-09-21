@@ -152,7 +152,7 @@ ok "Parquets built"
 log "Clearing feature-extract cache"
 docker run --rm --network wfp-lmr-capstone_lmr-net \
     -e MC_HOST_lmr=http://minioadmin:minioadmin@minio:9000 \
-    --entrypoint mc minio/mc:latest \
+    --entrypoint mc quay.io/minio/mc:latest \
     rm --recursive --force lmr/lmr-data-cogs-local/inference/ 2>&1 | tail -5 || true
 ok "Cache cleared"
 

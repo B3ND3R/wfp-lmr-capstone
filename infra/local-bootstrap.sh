@@ -75,7 +75,7 @@ mc_docker() {
         -v "$BUNDLE_DIR:/bundle:ro" \
         -e "MC_HOST_lmr=http://$MINIO_USER:$MINIO_PASS@minio:9000" \
         --entrypoint mc \
-        minio/mc:latest "$@"
+        quay.io/minio/mc:latest "$@"
 }
 
 require_docker() {
