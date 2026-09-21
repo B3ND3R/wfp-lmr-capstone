@@ -38,13 +38,10 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-ndvi/{YYYY_MM_DD}/250m_16_days_NDVI.tif&rescale=-2000,10000&colormap_name=ylgn",
     "dates": [
-      "2026-02-26",
-      "2026-03-22",
-      "2026-03-30",
-      "2026-04-07",
-      "2026-04-15",
-      "2026-05-09",
-      "2026-05-25"
+      "2026-07-04",
+      "2026-07-12",
+      "2026-07-20",
+      "2026-08-05"
     ],
     "legend_text": "Normalized Difference Vegetation Index - vegetation health indicator (scale /10000)",
     "legend": [
@@ -124,14 +121,10 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-lst-day/{YYYY_MM_DD}/LST_Day_1km.tif&rescale=13000,16000&colormap_name=ylorrd",
     "dates": [
-      "2026-03-06",
-      "2026-03-30",
-      "2026-04-07",
-      "2026-04-15",
-      "2026-04-23",
-      "2026-05-17",
-      "2026-06-02",
-      "2026-06-10"
+      "2026-07-12",
+      "2026-07-20",
+      "2026-07-28",
+      "2026-08-13"
     ],
     "legend_text": "Daytime Land Surface Temperature (Kelvin x 50, e.g. 14500 = 290K = 17C)",
     "legend": [
@@ -279,14 +272,10 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-sr/{YYYY_MM_DD}/sur_refl_b01.tif&rescale=0,5000&colormap_name=greys",
     "dates": [
-      "2026-03-06",
-      "2026-03-30",
-      "2026-04-07",
-      "2026-04-15",
-      "2026-04-23",
-      "2026-05-17",
-      "2026-06-02",
-      "2026-06-10"
+      "2026-07-12",
+      "2026-07-20",
+      "2026-07-28",
+      "2026-08-13"
     ],
     "legend_text": "MODIS Band 1 (Red) surface reflectance",
     "legend": [
@@ -312,14 +301,10 @@
     "max_zoom": 14,
     "base_url": "http://localhost:8000/cog/tiles/WebMercatorQuad/{z}/{x}/{y}?url=s3://lmr-data-cogs-local/ingested/modis-sr/{YYYY_MM_DD}/sur_refl_b02.tif&rescale=0,7000&colormap_name=greys",
     "dates": [
-      "2026-03-06",
-      "2026-03-30",
-      "2026-04-07",
-      "2026-04-15",
-      "2026-04-23",
-      "2026-05-17",
-      "2026-06-02",
-      "2026-06-10"
+      "2026-07-12",
+      "2026-07-20",
+      "2026-07-28",
+      "2026-08-13"
     ],
     "legend_text": "MODIS Band 2 (NIR) surface reflectance",
     "legend": [
@@ -376,9 +361,8 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-monthly/{YYYY_MM_DD}",
     "dates": [
-      "2026-03-01",
-      "2026-04-01",
-      "2026-05-01"
+      "2026-07-01",
+      "2026-08-01"
     ],
     "admin_code": "pcode",
     "admin_level": 3,
@@ -522,7 +506,8 @@
     "type": "admin_level_data",
     "path": "http://localhost:8000/predictions/livestock-mortality-quadseasonal/{YYYY_MM_DD}",
     "dates": [
-      "2026-09-30"
+      "2026-09-30",
+      "2026-11-30"
     ],
     "admin_code": "pcode",
     "admin_level": 3,
